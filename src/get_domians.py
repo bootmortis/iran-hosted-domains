@@ -38,6 +38,10 @@ def adsl_tci() -> Iterable[str]:
     with open(consts.adsl_tci_file_path, "r") as file:
         return (line.strip() for line in file.readlines())
 
+def iran_directory() -> Iterable[str]:
+    with open(consts.iran_directory_file_path, "r") as file:
+        return [line.strip() for line in file]
+
 
 def ads() -> Iterable[str]:
     resp = requests.get(consts.ads_url)

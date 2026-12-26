@@ -56,6 +56,7 @@ if __name__ == "__main__":
         get_domians.enamad(),
         get_domians.iwmf(),
         get_domians.adsl_tci(),
+        get_domians.iran_directory(),
         get_domians.v2fly(),
     )
 
