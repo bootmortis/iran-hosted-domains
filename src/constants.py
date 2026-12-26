@@ -9,6 +9,8 @@ iwmf_url = "https://raw.githubusercontent.com/Chocolate4U/iwmf.ir-Mirror/main/da
 
 # input files
 adsl_tci_file_path = "src/data/adsl_tci.txt"
+# https://github.com/kaldaun/iran-directory, only the domains that resolve to Iranian IPs
+iran_directory_file_path = "src/data/iran_directory.txt"
 
 # Output files
 ad_domains_path = "output/ads.txt"
