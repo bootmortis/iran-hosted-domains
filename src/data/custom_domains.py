@@ -10,6 +10,7 @@ custom_domains = {
         "aanidarman.com",
         "abankapp.ir",
         "abianpharmed.com",
+        "abqz.ir",
         "abris.cloud",
         "actoverco.com",
         "adaklock.com",
